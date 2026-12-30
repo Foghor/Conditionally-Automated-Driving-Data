@@ -59,4 +59,4 @@ so that users always access the most current version.
 
 ## Contact
 
-For access to and questions about this dataset, please open an [issue](https://github.com/Foghor/Conditionally-Automated-Driving-Data/issues).
+For access to the full dataset and questions, please open an [issue](https://github.com/Foghor/Conditionally-Automated-Driving-Data/issues).
