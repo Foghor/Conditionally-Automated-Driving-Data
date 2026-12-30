@@ -1,0 +1,8 @@
+---
+category: data
+filename: takeover_data.mat
+weight: 1
+title: Takeover Data
+description: Raw driving simulator recordings including takeover times, steering, speed, acceleration and scenario conditions across eight driving scenarios.
+type: application/x-matlab-data
+---
