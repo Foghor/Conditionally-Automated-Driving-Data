@@ -54,7 +54,7 @@ If you use this dataset, please cite:
 This dataset is published under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) licence.
 
 You are free to adapt the data for any purpose, provided you give appropriate credit.
-Please link to this repository rather than redistributing the data directly to others,
+Please link to this repository rather than modifying or redistributing the data directly to others,
 so that users always access the most current version.
 
 ## Contact
