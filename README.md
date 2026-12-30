@@ -1,54 +1,60 @@
-data-publishing-template
-========================
+Conditionally Automated Driving Takeover Data
+==============================================
 
-There is a step by step guide available <a href="http://training.theodi.org/resources/ODIDataTemplate.pdf" target="_blank">here</a>.
+## Overview
 
-Provides a template for publishing a high quality open dataset. Each repository is designed to host a single dataset, consisting of one or more files.
+This repository hosts data from a driving simulator study investigating takeover time (TOT) in SAE Level 3 conditionally automated driving. Participants experienced takeover requests across four driving scenarios, each with two complexity levels, while engaged in non-driving related tasks.
 
-To create a dataset with open data certificate
+The dataset supports research on different aspects of takeover studies depending on intended goals.
 
-1) Fork the <a href="https://github.com/theodi/data-publishing-template" target="_blank">template repository</a> and rename the repository to something more akin to the dataset you will be publishing. This can be done from the respositories settings menu. At the same time re-enable issues from the same screen.
+## Dataset contents
 
-2) Upload <b>data files</b> into the <b>data/</b> directory.
+The data files are located in the `data/` directory. Each file is described by a companion `.data` metadata file.
 
-3) For each file uploaded you need to add a <b>.data</b> file in the data directory that specifies the metadata for the file, this file should look like the examples and contain the following fields. Note that the category <b>must not</b> be changed from data.
+## Data columns
 
-```
-category: data
-filename: filename.csv
-weight: 2
-title: June 2014
-description: Transactions in June 2014
-type: text/csv
-```
-
-Key:
-
-```
-weight: The position that the file is displayed on the page, 1 being first.
-
-type: The IANA mime type of the file, e.g. text/csv, application/json etc.
-```
-
-4) Edit <b>_config.yml</b> and fill in all the values that describe this dataset, changing the examples
-
-5) Point <b>certificates.theodi.org</b> at the front page of the site and let it automatically fill in values (then add the embed code to _config.yml)
-
-6) Note that many of the certificate fields can be filled in by using the github features that are available under the "Data quality and accuracy" sections.
+Data columns include:
 
 
-To customise the look and feel of your dataset site
-===================================================
+| Column  | Variable                                      | Range                                              |
+|---------|-----------------------------------------------|----------------------------------------------------|
+| Data:0  | SIMULINK's time                               | 0 : 0.01 : ∞                                      |
+| Data:1  | SCANeR's time                                 | 0 : 0.01 : ∞ [s]                                  |
+| Data:2  | TOR occurrence                                | 0: Not occurred; 1 or 2: Occurred                  |
+| Data:3  | Driving mode                                  | 0: Manual; 2: Autonomous                           |
+| Data:4  | Steering wheel angle                          | [rad] Left: positive; middle: 0; Right: negative   |
+| Data:5  | Time to collision                             | [s] 999 in infinity                                |
+| Data:6  | Type of NDRT                                  | 1: Reading; 2: Proofreading; 3: Proofreading aloud |
+| Data:7  | Set when driver repeats the correct word      | 0: Default; 1: Repeat aloud (intended but not used)            |
+| Data:8  | Acceleration                                  | [m/s²]                                             |
+| Data:9  | Position(x) of car from opposite/bicycle      | [m]                                                |
+| Data:10 | Position(y) of car from opposite/bicycle      | [m]                                                |
+| Data:11 | Speed of car from opposite/bicycle            | [km/h]                                             |
+| Data:12 | Indicators                                    | −1: Right; 0: Off; 1: Left                         |
+| Data:13 | Type of TOR                                   | 1: Simple; 2: Right/Left                           |
+| Data:14 | Number of scenario                            | 5 scenarios × 3 levels                             |
+| Data:15 | Speed limit                                   | [km/h]                                             |
+| Data:16 | Accelerator pedal                             | [0,1] 0: Released; 1: Pressed                      |
+| Data:17 | Speed                                         | [km/h]                                             |
+| Data:18 | Departure from centre of specified lane       | [m]                                                |
+| Data:19 | Brake pedal                                   | [0,…) 0: Released                                  |
+| Data:20 | Position(x) of Pedestrian/TOR car ahead       | [m]                                                |
+| Data:21 | Position(y) of Pedestrian/TOR car ahead       | [m]                                                |
+| Data:22 | Speed of Pedestrian/TOR car ahead             | [km/h]                                             |
 
-1) Replace logo.png in the img directory with your own company logo
 
-2) edit css/style.css to change colour schemes of the site.
+## Citation
 
-Additional sexiness
-===================
+If you use this dataset, please cite:
 
-The <a href="http://theodi.org" target="_blank">Open Data Institute</a> Github Data publisher automatically produces the following:
+> [Foghor Tanshi and Dirk Söffker]. (2027). Conditionally Automated Driving Takeover Data. GitHub. https://github.com/Foghor/Conditionally-Automated-Driving-Data
 
-* A webpage to host a dataset containing full embedded dcat metadata conforming to <a href="https://theodi.org/guides/marking-up-your-dataset-with-dcat" target="_blank">this best practice guideline</a>.
+## Licence
 
-* A datapackage.json file corresponding to the <a href="https://okfn.org/" target="_blank">Open Knowledge</a> guideline for producing a <a href="http://dataprotocols.org/tabular-data-package/" target="_blank">tabular data package</a>.
+This dataset is published under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) licence.
+
+You are free to adapt the data for any purpose but not share, provided you give appropriate credit.
+
+## Contact
+
+For access to and questions about this dataset, please open an [issue](https://github.com/Foghor/Conditionally-Automated-Driving-Data/issues).

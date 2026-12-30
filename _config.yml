@@ -1,12 +1,12 @@
-title: Transactions over £25,000 in the Foreign and Commonwealth Office
-description: An example dataset taken from <a href="http://data.gov.uk/dataset/financial-transactions-data-fco" target="_blank">data.gov.uk</a> used here to demonstrate the open data publishing template in Github. This dataset is a monthly-updated list of all financial transactions spending over £25,000 made by the Foreign and Commonwealth Office, as part of the Government's commitment to transparency in expenditure.
+title: Conditionally Automated Driving Takeover Data
+description: Driving simulator data from a takeover study in SAE Level 3 conditionally automated driving. The dataset contains raw scenario conditions and non-driving related task states across eight driving scenarios with two complexity levels each. 
 
-publisher_text: Foreign and Commonwealth Office
-publisher_url: http://data.gov.uk/publisher/foreign-and-commonwealth-office
+publisher_text: Foghor Tanshi and Dirk Söffker
+publisher_url: https://github.com/Foghor
 
-license_text: UK Open Government Licence (OGL)
-license_url: http://reference.data.gov.uk/id/open-government-licence
+license_text: Creative Commons Attribution 4.0 International (CC BY 4.0)
+license_url: https://creativecommons.org/licenses/by/4.0/
 
-frequency: Monthly
+frequency: Static
 
-certificate_embed: <script src='https://certificates.theodi.org/datasets/2502/certificates/14842/badge.js'></script>
+certificate_embed:
