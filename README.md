@@ -47,13 +47,15 @@ Data columns include:
 
 If you use this dataset, please cite:
 
-> [Foghor Tanshi and Dirk Söffker]. (2027). Conditionally Automated Driving Takeover Data. GitHub. https://github.com/Foghor/Conditionally-Automated-Driving-Data
+> [Foghor Tanshi and Dirk Söffker]. (2026). Conditionally Automated Driving Takeover Data. GitHub. https://github.com/Foghor/Conditionally-Automated-Driving-Data
 
 ## Licence
 
 This dataset is published under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) licence.
 
-You are free to adapt the data for any purpose but not share, provided you give appropriate credit.
+You are free to adapt the data for any purpose, provided you give appropriate credit.
+Please link to this repository rather than redistributing the data directly to others,
+so that users always access the most current version.
 
 ## Contact
 
